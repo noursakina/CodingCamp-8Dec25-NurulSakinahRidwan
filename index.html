@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="/js/script.js"></script>
+    <link href="/css/style.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="wrapper">
+        <header class="header">
+            <div>
+                <h1>To Do List</h1>
+            </div>
+        </header>
+        <main>
+            <section class="input">
+                <form>
+                    <input type="text" id="todo-input" class="todo-input" placeholder="Add a to do...">
+                    <input type="date" id="todo-date" class="todo-date">
+                    <button type="button" class="todo-add">+</button>
+                </form>
+            </section>
+            <section class="action">
+                <button class="filter-button" type="button"><b>Filter</b></button>
+                <button class="delete-button" type="button"><b>Delete All</b></button>
+            </section>
+            <section>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Task</th>
+                            <th>Due Date</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="task-id">
+                        <tr>
+                            <td colspan="4" class="not-found">No task found</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>  
+        <footer>
+        <p>&copy; 2025 To Do List. By Noursakina. All rights reserved.</p>
+        </footer>  
+    </div>
+</body>
+
+</html>
