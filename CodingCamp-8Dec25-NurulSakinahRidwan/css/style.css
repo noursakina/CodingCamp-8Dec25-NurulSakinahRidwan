@@ -1,0 +1,164 @@
+:root {
+    --warna-utama: #dd4f67;
+    --warna-shadow: #7b1929;
+    --warna-sekunder: #ed8697;
+    --warna-tersier: #f7d1d3;
+    --warna-button1: #583A37;
+    --warna-button2: #dd4f67;
+    --warna-tulisan-table: #FBF6EF;
+    --radius-button: 8px;
+}
+
+* {
+    font-family: "Google Sans";
+
+}
+body {
+    justify-items: center;
+    align-content: center;
+    height: 100vh;
+    padding: 0 20px;
+    background-color: #d8f9dd;
+}
+
+.wrapper {
+    border: 1px solid var(--warna-button2);
+    box-shadow: 0px 0px 6px 2px var(--warna-sekunder);
+    border-radius: 12px;
+    padding: 24px 32px;
+    width: 100%;
+    max-width: 640px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: var(--warna-tersier);
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+}
+
+h1 {
+    padding: 0;
+    margin: 0;
+    font-weight: 900;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+section.action {
+    display: flex;
+    justify-content: space-between;
+}
+
+section.action button {
+    padding: 8px 12px;
+    border: 0;
+    font-size: 16px;
+    background-color: var(--warna-button1);
+    color: var(--warna-tulisan-table);
+    border-radius: var(--radius-button);
+    box-shadow: 2px 2px 4px 0 black;
+    cursor: pointer;
+}
+
+section.action button:hover {
+    background-color: #7a5e5a;
+}
+
+section.action .filter-button {
+    background-color: var(--warna-button2);
+    box-shadow: 2px 2px 4px 0 var(--warna-shadow);
+}
+
+section.action .filter-button:hover {
+    background-color: #e16c7f;
+}
+
+section.input > form {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+}
+
+section.input,
+section.input > form {
+    width: 100%;
+}
+
+.todo-input, .todo-date, .todo-add {
+    height: 32px;
+    box-sizing: border-box;
+    padding: 20px 12px;
+    border-radius: 8px;
+    border: 1px solid black;
+    width: 100%;
+    font-size: 16px;
+}
+
+.todo-input, .todo-date {
+    border-color: var(--warna-button2)
+}
+
+.todo-add {
+    width: 48px;
+    flex-shrink: 0;
+    flex-grow: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--warna-button2);
+    border-color: var(--warna-button2);
+    box-shadow: 2px 2px 4px 0 var(--warna-shadow);
+    color: #d8f9dd;
+    font-size: 32px;
+    line-height: 100%;
+    cursor: pointer;
+}
+
+.todo-add:hover {
+background-color: #e16c7f;
+}
+
+table {
+    width: 100%;
+    border: 0;
+    border-spacing: 0;
+    background-color: var(--warna-sekunder);
+    border-radius: 8px;
+    overflow: hidden;
+    color: #FBF6EF;
+}
+
+th, td {
+    border: 0 solid;
+    padding: 10px 12px;
+    text-align: center;
+}
+
+.not-found {
+    text-align: center;
+    padding: 22px 0;
+    font-weight: 500;
+}
+
+thead {
+    background-color: var(--warna-utama);
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+footer > p {
+    margin: 0;
+    color: grey;
+    font-size: 12px;
+}
